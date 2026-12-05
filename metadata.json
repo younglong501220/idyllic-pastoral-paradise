@@ -1,0 +1,6 @@
+{
+  "name": "刃與三國：世外桃源田園篇",
+  "description": "3D 黏土箱庭三國田園模擬遊戲：養雞種菜、擴建三階段豪華大宅、邀請關羽張飛諸葛亮隱居做客，搭配純代碼 Web Audio API 古風田園音效。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
